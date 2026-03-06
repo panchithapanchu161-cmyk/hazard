@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeCampus - Disaster Preparedness System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🛡️ SafeCampus</h1>
+            <p class="subtitle">Your Emergency Response Guide</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Disaster Selection Section -->
+            <section class="section disaster-section">
+                <h2>Select a Disaster Scenario</h2>
+                <div class="disaster-buttons">
+                    <button class="disaster-btn" data-disaster="EARTHQUAKE">
+                        <span class="icon">🔄</span>
+                        <span>Earthquake</span>
+                    </button>
+                    <button class="disaster-btn" data-disaster="FIRE">
+                        <span class="icon">🔥</span>
+                        <span>Fire</span>
+                    </button>
+                    <button class="disaster-btn" data-disaster="FLOOD">
+                        <span class="icon">💧</span>
+                        <span>Flood</span>
+                    </button>
+                    <button class="disaster-btn" data-disaster="CYCLONE">
+                        <span class="icon">🌪️</span>
+                        <span>Cyclone</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Safety Actions Section -->
+            <section class="section safety-section" id="safetySection" style="display: none;">
+                <h2>Immediate Safety Actions</h2>
+                <div class="disaster-title" id="disasterTitle"></div>
+                <div class="safety-steps" id="safetySteps"></div>
+            </section>
+
+            <!-- Preparedness Checklist -->
+            <section class="section checklist-section" id="checklistSection" style="display: none;">
+                <h2>Preparedness Checklist</h2>
+                <form id="checklistForm">
+                    <div id="checklistItems"></div>
+                </form>
+                <button class="btn-primary" id="calculateBtn" style="display: none;">Calculate Preparedness Score</button>
+            </section>
+
+            <!-- Emergency Resources -->
+            <section class="section resources-section" id="resourcesSection" style="display: none;">
+                <h2>Emergency Contacts & Resources</h2>
+                <div id="emergencyContacts"></div>
+                <div class="tips-box" id="tipsBox"></div>
+            </section>
+
+            <!-- Results Section -->
+            <section class="section results-section" id="resultsSection" style="display: none;">
+                <h2>Your Preparedness Report</h2>
+                <div class="results-card">
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="scorePercent">0%</span>
+                        </div>
+                        <p id="scoreText">Not Assessed</p>
+                    </div>
+                    <div class="schema-box">
+                        <h3>JSON Schema Response</h3>
+                        <pre id="jsonOutput"></pre>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Reset Button -->
+            <div class="button-group" id="resetGroup" style="display: none;">
+                <button class="btn-secondary" id="resetBtn">← Back to Disasters</button>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>SafeCampus © 2026 | Stay Safe, Stay Prepared</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
